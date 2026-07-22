@@ -1,0 +1,92 @@
+# =========================
+# PYTHON
+# =========================
+
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+coverage.xml
+
+# =========================
+# NODE
+# =========================
+
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+.turbo/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# =========================
+# ENV
+# =========================
+
+.env
+.env.local
+.env.*
+!.env.example
+*.local
+
+# =========================
+# OS FILES
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# LOGS
+# =========================
+
+*.log
+*.pid
+backend/uvicorn*.log
+frontend/next-dev*.log
+frontend/.next/dev/logs/
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# BUILD
+# =========================
+
+dist/
+build/
+
+# =========================
+# CACHE
+# =========================
+
+.cache/
+*.tsbuildinfo
+
+# =========================
+# DATABASES
+# =========================
+
+*.db
+*.sqlite3
+*.sqlite
+!backend/database/stocks.db
